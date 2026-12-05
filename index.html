@@ -1,1 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ฟอร์มสมัครเข้าร่วมอบรม</title>
+</head>
+<body>
 
+<h1>ฟอร์มสมัครเข้าร่วมอบรม</h1>
+
+<form onsubmit="alert('ส่งข้อมูลเรียบร้อย'); return false;">
+
+ชื่อ-นามสกุล:<br>
+<input type="text" required>
+<br><br><br>
+
+อีเมล:<br>
+<input type="email" required>
+<br><br><br>
+
+เบอร์โทรศัพท์:<br>
+<input type="tel" required>
+<br><br><br>
+
+วันเข้าร่วม:<br>
+<select required>
+<option value="">เลือกวันที่</option>
+<option>6 ธันวาคม 2569</option>
+<option>7 ธันวาคม 2569</option>
+<option>8 ธันวาคม 2569</option>
+</select>
+
+<br><br><br>
+
+<input type="radio" name="time" required>
+รอบเช้า<br>
+<input type="radio" name="time">
+รอบบ่าย
+
+<br><br><br>
+
+<input type="checkbox">
+สอนการใช้GitHub<br>
+<input type="checkbox">
+สอนการใช้HTML
+
+<br><br><br>
+
+ความคิดเห็น:<br>
+<textarea rows="6" cols="65"></textarea>
+
+<br><br><br>
+
+<button type="submit">ส่งข้อมูล</button>
+
+</form>
+</body>
+</html>
